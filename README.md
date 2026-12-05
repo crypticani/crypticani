@@ -272,17 +272,17 @@
 ## ⏱️ `$ wakatime --stats --today`
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-711%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-712%20hrs%2056%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-139%20hrs%2030%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-4-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 2.0 MB Used in GitHub's Storage 
  > 
-> 🏆 570 Contributions in the Year 2026
+> 🏆 574 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -293,21 +293,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1713 commits        ██████░░░░░░░░░░░░░░░░░░░   22.62 % 
-🌆 Daytime                2975 commits        ██████████░░░░░░░░░░░░░░░   39.28 % 
-🌃 Evening                2865 commits        █████████░░░░░░░░░░░░░░░░   37.83 % 
-🌙 Night                  20 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+🌞 Morning                1714 commits        █████░░░░░░░░░░░░░░░░░░░░   21.61 % 
+🌆 Daytime                3205 commits        ██████████░░░░░░░░░░░░░░░   40.42 % 
+🌃 Evening                2991 commits        █████████░░░░░░░░░░░░░░░░   37.72 % 
+🌙 Night                  20 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.25 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1235 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.31 % 
-Tuesday                  909 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.00 % 
-Wednesday                1888 commits        ██████░░░░░░░░░░░░░░░░░░░   24.93 % 
-Thursday                 1148 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.16 % 
-Friday                   1337 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-Saturday                 450 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
-Sunday                   606 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.00 % 
+Monday                   1285 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.20 % 
+Tuesday                  946 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.93 % 
+Wednesday                2005 commits        ██████░░░░░░░░░░░░░░░░░░░   25.28 % 
+Thursday                 1180 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.88 % 
+Friday                   1458 commits        █████░░░░░░░░░░░░░░░░░░░░   18.39 % 
+Saturday                 450 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.67 % 
+Sunday                   606 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.64 % 
 ```
 
 
@@ -317,21 +317,22 @@ Sunday                   606 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-YAML                     33 mins             ████████████░░░░░░░░░░░░░   48.30 % 
-TypeScript               26 mins             ██████████░░░░░░░░░░░░░░░   38.20 % 
-Bash                     5 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
-Docker                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+JSON                     1 hr 2 mins         █████████████░░░░░░░░░░░░   51.33 % 
+TypeScript               26 mins             █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
+SQL                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
+YAML                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
+Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
 
 🔥 Editors: 
-VS Code                  1 hr 8 mins         █████████████████████████   100.00 % 
+VS Code                  2 hrs 2 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-railway-iac              35 mins             █████████████░░░░░░░░░░░░   51.70 % 
-mypeople-transpiler      22 mins             ████████░░░░░░░░░░░░░░░░░   32.23 % 
-hr-cdn                   11 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.08 % 
+mypeople-transpiler      1 hr 15 mins        ████████████████░░░░░░░░░   62.03 % 
+railway-iac              35 mins             ███████░░░░░░░░░░░░░░░░░░   28.96 % 
+hr-cdn                   11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.01 % 
 
 💻 Operating System: 
-Linux                    1 hr 8 mins         █████████████████████████   100.00 % 
+Linux                    2 hrs 2 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -353,7 +354,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 03/12/2026 20:10:44 UTC
+ Last Updated on 05/12/2026 01:29:00 UTC
 <!--END_SECTION:waka-->
 
 ---

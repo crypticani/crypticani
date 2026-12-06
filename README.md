@@ -272,7 +272,7 @@
 ## ⏱️ `$ wakatime --stats --today`
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-712%20hrs%2056%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-712%20hrs%2058%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-139%20hrs%2030%20mins-blue?style=flat)
 
@@ -317,22 +317,22 @@ Sunday                   606 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JSON                     1 hr 2 mins         █████████████░░░░░░░░░░░░   51.33 % 
-TypeScript               26 mins             █████░░░░░░░░░░░░░░░░░░░░   21.41 % 
-SQL                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.47 % 
-YAML                     11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.23 % 
-Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.61 % 
+JSON                     1 hr 2 mins         ██████████████░░░░░░░░░░░   54.28 % 
+TypeScript               24 mins             █████░░░░░░░░░░░░░░░░░░░░   21.27 % 
+SQL                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
+YAML                     11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
+Docker                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
 
 🔥 Editors: 
-VS Code                  2 hrs 2 mins        █████████████████████████   100.00 % 
+VS Code                  1 hr 55 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-mypeople-transpiler      1 hr 15 mins        ████████████████░░░░░░░░░   62.03 % 
-railway-iac              35 mins             ███████░░░░░░░░░░░░░░░░░░   28.96 % 
-hr-cdn                   11 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.01 % 
+mypeople-transpiler      1 hr 15 mins        ████████████████░░░░░░░░░   65.59 % 
+railway-iac              28 mins             ██████░░░░░░░░░░░░░░░░░░░   24.39 % 
+hr-cdn                   11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
 
 💻 Operating System: 
-Linux                    2 hrs 2 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 55 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -354,7 +354,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 01:29:00 UTC
+ Last Updated on 06/12/2026 00:42:40 UTC
 <!--END_SECTION:waka-->
 
 ---

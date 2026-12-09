@@ -293,21 +293,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1714 commits        █████░░░░░░░░░░░░░░░░░░░░   20.82 % 
-🌆 Daytime                3418 commits        ██████████░░░░░░░░░░░░░░░   41.52 % 
-🌃 Evening                3081 commits        █████████░░░░░░░░░░░░░░░░   37.42 % 
-🌙 Night                  20 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+🌞 Morning                1714 commits        █████░░░░░░░░░░░░░░░░░░░░   19.85 % 
+🌆 Daytime                3698 commits        ███████████░░░░░░░░░░░░░░   42.84 % 
+🌃 Evening                3201 commits        █████████░░░░░░░░░░░░░░░░   37.08 % 
+🌙 Night                  20 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.23 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1331 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.17 % 
-Tuesday                  961 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.67 % 
-Wednesday                2125 commits        ██████░░░░░░░░░░░░░░░░░░░   25.81 % 
-Thursday                 1195 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.51 % 
-Friday                   1565 commits        █████░░░░░░░░░░░░░░░░░░░░   19.01 % 
-Saturday                 450 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
-Sunday                   606 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.36 % 
+Monday                   1391 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.11 % 
+Tuesday                  981 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.36 % 
+Wednesday                2285 commits        ███████░░░░░░░░░░░░░░░░░░   26.47 % 
+Thursday                 1215 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.07 % 
+Friday                   1705 commits        █████░░░░░░░░░░░░░░░░░░░░   19.75 % 
+Saturday                 450 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.21 % 
+Sunday                   606 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.02 % 
 ```
 
 
@@ -317,22 +317,22 @@ Sunday                   606 commits         ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Kolkata
 
 💬 Programming Languages: 
-JSON                     1 hr 2 mins         ██████████████░░░░░░░░░░░   54.28 % 
-TypeScript               24 mins             █████░░░░░░░░░░░░░░░░░░░░   21.27 % 
-SQL                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.07 % 
-YAML                     11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
-Docker                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.12 % 
+JSON                     1 hr 2 mins         █████████████████░░░░░░░░   68.18 % 
+SQL                      12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.90 % 
+YAML                     11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.89 % 
+Docker                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.92 % 
+TypeScript               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.10 % 
 
 🔥 Editors: 
-VS Code                  1 hr 55 mins        █████████████████████████   100.00 % 
+VS Code                  1 hr 32 mins        █████████████████████████   100.00 % 
 
 🐱‍💻 Projects: 
-mypeople-transpiler      1 hr 15 mins        ████████████████░░░░░░░░░   65.59 % 
-railway-iac              28 mins             ██████░░░░░░░░░░░░░░░░░░░   24.39 % 
-hr-cdn                   11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.02 % 
+mypeople-transpiler      1 hr 15 mins        █████████████████████░░░░   82.39 % 
+hr-cdn                   11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.59 % 
+railway-iac              4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.02 % 
 
 💻 Operating System: 
-Linux                    1 hr 55 mins        █████████████████████████   100.00 % 
+Linux                    1 hr 32 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -354,7 +354,7 @@ Rust                     1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 08/12/2026 06:30:47 UTC
+ Last Updated on 09/12/2026 04:13:01 UTC
 <!--END_SECTION:waka-->
 
 ---
